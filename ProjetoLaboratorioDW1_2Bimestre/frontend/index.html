@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LabTech - Sistema de Laboratório</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Laboratório</h1>
+
+        <p>Sistema de Consultas do Laboratório</p>
+
+    </header>
+
+    <main>
+
+        <section class="container">
+
+            <div class="card">
+
+                <h2>Todos os Experimentos</h2>
+
+                <button onclick="listarTodos()">
+
+                    Listar Todos
+
+                </button>
+
+                <div
+                    id="resultadoTodos"
+                    class="resultado"
+                >
+
+                    ...
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Buscar por Categoria</h2>
+
+                <label>
+
+                    Categoria
+
+                </label>
+
+                <input
+                    type="text"
+                    id="inputCategoria"
+                    placeholder="Digite a categoria"
+                >
+
+                <button onclick="buscarCategoria()">
+
+                    Buscar
+
+                </button>
+
+                <div
+                    id="resultadoCategoria"
+                    class="resultado"
+                >
+
+                    ...
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Buscar por Pesquisador</h2>
+
+                <label>
+
+                    Pesquisador
+
+                </label>
+
+                <input
+                    type="text"
+                    id="inputPesquisador"
+                    placeholder="Digite o pesquisador"
+                >
+
+                <button onclick="buscarPesquisador()">
+
+                    Buscar
+
+                </button>
+
+                <div
+                    id="resultadoPesquisador"
+                    class="resultado"
+                >
+
+                    ...
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Buscar por Tempo</h2>
+
+                <label>
+
+                    Tempo máximo (min)
+
+                </label>
+
+                <input
+                    type="number"
+                    id="inputTempo"
+                    placeholder="Digite o tempo"
+                >
+
+                <button onclick="buscarTempo()">
+
+                    Buscar
+
+                </button>
+
+                <div
+                    id="resultadoTempo"
+                    class="resultado"
+                >
+
+                    ...
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>Arthur Gabriel da Cruz Fonseca - Projeto DW1 - Sistema de Laboratório</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
